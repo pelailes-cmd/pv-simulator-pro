@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "PV Simulator Pro",
+    "slug": "pv-simulator-pro",
+    "scheme": "pvsim",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0F1A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pvsim.pro"
+    },
+    "android": {
+      "package": "com.pvsim.pro",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F1A"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
